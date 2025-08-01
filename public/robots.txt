@@ -1,0 +1,10 @@
+# https://www.robotstxt.org/robotstxt.html
+User-agent: *
+Allow: /
+
+# Disallow admin or private areas (add these when you have backend)
+# Disallow: /admin/
+# Disallow: /api/private/
+
+# Sitemap location (add this when you deploy)
+# Sitemap: https://yourjobportal.com/sitemap.xml
